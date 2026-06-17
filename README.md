@@ -1,0 +1,1 @@
+# Knowledge Base Driven Development (KBDD)\n\nSee docs/ and templates/ for documentation.
